@@ -34,7 +34,7 @@
     "expo-server-sdk": "^8.0.0",
     "fastify": "^5.12.8",
     "firebase": "^13.5.0",
-    "firebase-admin": "^14.6.0",
+    "firebase-admin": "^14.7.0",
     "fluent-json-schema": "^6.0.2",
     "pkg-dir": "^5.0.0",
     "uniqid": "^5.0.3",
